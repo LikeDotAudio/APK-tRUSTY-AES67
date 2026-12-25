@@ -71,6 +71,6 @@ The pictures show the pages from the source folder, with no plugin running. The 
 ## Limits
 
 - The clock is not a boundary clock.
-- ST 2110-31 (AM824) is refused.
+- The plugin refuses ST 2110-31 (AM824).
 - A loopback substream has a maximum of 32 channels.
 - RTSP answers `DESCRIBE` only.
