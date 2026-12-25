@@ -9,5 +9,6 @@ How to use it and how it is built.
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — PLUGIN.AES67 |
 | [INTERFACES.md](INTERFACES.md) | APK-tRUSTY-AES67 — interfaces and deployment |
+| [MANUAL.md](MANUAL.md) | PLUGIN.AES67 manual |
 | [SMOKE.md](SMOKE.md) | Smoke test — PLUGIN.AES67 |
 <!-- /wiki:index -->
