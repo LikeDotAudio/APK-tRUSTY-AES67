@@ -62,3 +62,11 @@ JSON at `APK_AES67_STATE` (default `/var/lib/apkaudio/aes67/settings.json`). Fie
 ## Versions and standards
 
 `apk-plugin-runner` and `apkaudio-contracts` `sdk-v2.5`, `apkaudio-ravenna` `ravenna-v2.5.0` (`Cargo.toml`). AES67, SMPTE ST 2110-30, IEEE 1588-2008 (PTPv2), RFC 2974 (SAP), RFC 4566 (SDP), RTP L16 and L24.
+
+## Additions: build stamp and command result
+
+| Contract | Direction | Detail | Kept at |
+|---|---|---|---|
+| `APK_IMAGE_REV` | env, read | reported as `node.image_rev` in `GET /api/v1/status` (null when not set) | `SRC/src/daemon.rs:467` |
+| `CommandResult` payload | publish | `{"ok": true, "result": …}` or `{"ok": false, "error": …}` | `SRC/src/bus.rs:104-108` |
+| Stream document | publish, retained | `config`, `state` (`disabled`, `starting`, `waiting`, or the live state), `error`; a source adds `sdp`, `conformance_level`; a sink adds `stream`, `sender`, `ssrc`. A removed stream is cleared with an empty retained payload | `SRC/src/bus.rs:162-210` |
