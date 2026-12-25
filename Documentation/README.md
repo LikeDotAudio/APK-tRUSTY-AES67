@@ -11,6 +11,7 @@ The documentation for `PLUGIN.AES67`, in the same lanes as the APK.audio monorep
 | [🔍Audits](%F0%9F%94%8DAudits/INDEX.md) | 1 | Findings against the built thing; known issues, measured. |
 | [🛣Roadmap](%F0%9F%9B%A3Roadmap/INDEX.md) | 1 | Nothing to do is kept here: every roadmap item lives in the APK.audio monorepo's `Documentation/🛣Roadmap/roadmap.htm`. |
 | [💡Notes and Ideas](%F0%9F%92%A1Notes%20and%20Ideas/INDEX.md) | 1 | Loose notes and ideas not yet filed. |
+| [🤝Standards and Protocols](%F0%9F%A4%9DStandards%20and%20Protocols/INDEX.md) | 1 | The external specifications this code conforms to. |
 | [📸Shots](%F0%9F%93%B8Shots/INDEX.md) | 2 | Screenshots and captures. |
 <!-- /wiki:lanes -->
 
